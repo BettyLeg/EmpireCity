@@ -117,3 +117,30 @@ form#quick_reply {
     margin: 0 !important;
     border-top: var(--border-ext);
 }
+.pagination span strong, .pagination span a:link:not(.pag-img) {
+    border: var(--border-ext);
+    border-radius: 100%;
+    background: var(--background-3);
+    height: 22px;
+    width: 20px;
+    color: var(--accent-1);
+    margin: 0 1px;
+}
+.pagination > span > strong {
+    background: var(--accent);
+    text-shadow: none;
+    color: #fafafa;
+    font-weight: 500;
+}
+.pagination span a, .pagination span a:link, .pagination span a:visited, .pagination span a:active {
+    background: var(--background-3);
+    border: var(--border-ext);
+    color: var(--accent-1);
+    font-weight: 500;
+}
+
+.semp-pag.pagination {
+    margin-top: 0;
+    padding-right: 5px;
+    gap: 0 !important;
+}
