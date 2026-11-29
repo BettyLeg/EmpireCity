@@ -74,3 +74,20 @@
     font-size: 1.2rem;
     color: #fafafa;
 }
+.cajon-respuesta .h3:before {
+    content: "\e567" !important;
+    font-family: uicons-solid-rounded!important;
+    font-size: 1.2rem;
+}
+.cajon-respuesta .h3 {--border: var(--border-ext);}
+.cajon-respuesta #quick_reply {background: var(--background-1);}
+form#quick_reply {
+    border: var(--border-ext);
+    border-radius: var(--border-radius);
+}
+.cajon-respuesta #quick_reply > div:not(#textarea_content) {
+    background: var(--background-2);
+    padding: 10px;
+    margin: 0 !important;
+    border-top: var(--border-ext);
+}
