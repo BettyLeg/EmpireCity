@@ -144,3 +144,21 @@ form#quick_reply {
     padding-right: 5px;
     gap: 0 !important;
 }
+.ectema-first i {
+    height: 100%;
+    border-right: var(--border-ext);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    width: 45px;
+    background: var(--background-3);
+    font-size: 1rem;
+}
+.ectema-first {
+    border: var(--border-ext);
+    margin: -15px 0 0;
+    padding: 0;
+    padding-right: 15px;
+    color: var(--accent-1);
+}
