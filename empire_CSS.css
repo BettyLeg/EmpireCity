@@ -1,3 +1,10 @@
+/** FUENTE **/
+@font-face{
+    font-family: 'NewYork';
+    src: url('https://bettyleg.github.io/EmpireCity/NewYork.otf');
+    font-weight: 900; /*black*/
+    font-style: normal;
+}
 /** ARRIBA DE LOS TEMAS **/
   div#info_open .h3 {
     margin: -10px -10px 10px -10px;
