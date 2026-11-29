@@ -6,6 +6,10 @@
     background: var(--background-2);
     font-weight: 400;
 }
+.ectem-title > div {
+    display: flex;
+    gap: 5px;
+}
 .ectem-t {
     border: var(--border-ext);
     border-radius: var(--border-radius);
