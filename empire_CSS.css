@@ -1,0 +1,65 @@
+/** ARRIBA DE LOS TEMAS **/
+  div#info_open .h3 {
+    margin: -10px -10px 10px -10px;
+    border-bottom: var(--border-ext);
+    padding: 10px;
+    background: var(--background-2);
+    font-weight: 400;
+}
+.ectem-t {
+    border: var(--border-ext);
+    border-radius: var(--border-radius);
+    background: var(--background-transparent);
+    overflow: hidden;
+}
+.ectem-title.cjflex {
+    height: 70px;
+    border-bottom: var(--border-ext);
+    background: var(--background-2);
+    justify-content: space-between;
+    padding: 0 20px;
+    overflow: hidden;
+    z-index: 1;
+    position: relative;
+}
+.ectem-info.cjflex {
+    justify-content: space-between;
+    padding: 10px;
+    text-transform: uppercase;
+    font-size: .65rem;
+    background: var(--background-1);
+}
+.ectem-title.cjflex h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    gap: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+    text-shadow: var(--text-shadow);
+    font-size: .85rem;
+    color: var(--accent-1);
+}
+.ectem-title.cjflex h2 i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+    color: hsl(from var(--color-text) h s l /.6);
+    margin-right: -40px;
+    z-index: -1;
+    opacity: .5;
+}
+.ectem-title.cjflex > div a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background: var(--accent-1);
+    border: var(--border-ext);
+    border-radius: var(--border-radius);
+    font-size: 1.2rem;
+    color: #fafafa;
+}
