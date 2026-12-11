@@ -176,22 +176,21 @@ div#postingbox > .h3 {
 
 fieldset.fields1 > dl {
     margin-bottom: 5px !important;
-    border: var(--border-ext);
+    border: var(--border-int);
 }
-
 div#message-box {
-    border: var(--border-ext);
     border-radius: var(--border-radius);
-    background: var(--background-1);
     margin-bottom: 5px;
 }
-
 div#smiley-box > .cjgrid > span {
-    border: var(--border-ext);
+    border: var(--border-int);
     font-weight: 600;
     color: var(--color-post);
+    height: 40px;
 }
-
+div#smileyContainer {
+    border: var(--border-int) !important;
+}
 .panel.row2 {
     background: transparent;
     padding: 0;
@@ -210,7 +209,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
 
 #postingbox dt {
     background: var(--background-2);
-    border-right: var(--border-ext);
+    border-right: var(--border-int);
     padding: 0 20px;
     text-align: center !important;
     justify-content: center;
@@ -311,9 +310,12 @@ select {
     text-shadow: var(--text-shadow);
 }
 .sceditor-toolbar {
-    border-bottom: var(--border-ext) !important;
+    border-bottom: var(--border-int) !important;
     margin-top: -2px !important;
     border-radius: var(--border-radius) var(--border-radius) 0 0 !important;
+}
+.sceditor-container.ltr.sourceMode {
+    border: var(--border-int) !important;
 }
 div#preview {
     border: var(--border-ext);
