@@ -294,4 +294,5 @@ select {
     margin: 5px 0 0;
     border-radius: var(--border-radius);
     border: var(--border-int);
+    text-shadow: var(--text-shadow);
 }
