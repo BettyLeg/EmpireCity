@@ -162,3 +162,66 @@ form#quick_reply {
     padding-right: 15px;
     color: var(--accent-1);
 }
+div#postingbox {
+    border: var(--border-ext);
+    background: var(--background-transparent);
+}
+
+div#postingbox > .h3 {
+    font-size: .7rem;
+    font-weight: 800;
+    border-bottom: var(--border-ext);
+    padding: 5px 10px;
+}
+
+fieldset.fields1 > dl {
+    margin-bottom: 5px !important;
+    border: var(--border-ext);
+}
+
+div#message-box {
+    border: var(--border-ext);
+    border-radius: var(--border-radius);
+    background: var(--background-1);
+    margin-bottom: 5px;
+}
+
+div#smiley-box > .cjgrid > span {
+    border: var(--border-ext);
+    font-weight: 600;
+    color: var(--color-post);
+}
+
+.panel.row2 {
+    background: transparent;
+    padding: 0;
+}
+
+fieldset.submit-buttons {
+    display: flex;
+    background: transparent;
+}
+
+a.button1, input.button1, a.button2, input.button2, button.button2, .external-module .external-more a {
+    border: var(--border-ext) !important;
+    border-radius: var(--border-radius);
+    font-size: .7rem !important;
+}
+
+#postingbox dt {
+    background: var(--background-2);
+    border-right: var(--border-ext);
+    padding: 0 20px;
+    text-align: center !important;
+    justify-content: center;
+    line-height: 100%;
+    font-size: .6rem !important;
+}
+
+#postingbox label {
+    text-align: center;
+    font-size: .65rem;
+    font-weight: 600;
+    color: var(--accent-1);
+    text-shadow: var(--text-shadow);
+}
