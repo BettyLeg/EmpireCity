@@ -225,3 +225,18 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     color: var(--accent-1);
     text-shadow: var(--text-shadow);
 }
+.inputbox {
+    border: var(--border-int) !important;
+    border-radius: var(--border-radius);
+    font-size: .72rem !important;
+    font-weight: 500 !important;
+    text-shadow: var(--text-shadow);
+    font-family: var(--font-text) !important;
+}
+select {
+    border: var(--border-int);
+    font-family: var(--font-text);
+}
+.sceditor-container .sceditor-button {
+    border: var(--border-int) !important;
+}
