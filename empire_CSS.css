@@ -299,7 +299,7 @@ select {
     background: var(--background-3);
     border-right: var(--border-int);
     font-size: 1rem;
-    color: var(--accent);
+    color: var(--accent-1);
     margin-right: 10px;
 }
 .ec-post-content {
