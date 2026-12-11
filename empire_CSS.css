@@ -164,7 +164,7 @@ form#quick_reply {
 }
 div#postingbox {
     border: var(--border-ext);
-    background: var(--background-transparent);
+    background: var(--background-2);
 }
 
 div#postingbox > .h3 {
