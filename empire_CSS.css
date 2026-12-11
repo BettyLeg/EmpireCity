@@ -310,3 +310,8 @@ select {
     border: var(--border-int);
     text-shadow: var(--text-shadow);
 }
+.sceditor-toolbar {
+    border-bottom: var(--border-ext) !important;
+    margin-top: -2px !important;
+    border-radius: var(--border-radius) var(--border-radius) 0 0 !important;
+}
