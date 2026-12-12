@@ -338,3 +338,9 @@ div#preview {
     font-size: .8rem;
     font-weight: 600;
 }
+a#fa_notifications {font-size: 0;}
+a#fa_notifications:after {
+    content: "\e1da";
+    font-size: .9rem;
+    font-family: uicons-solid-rounded !important;
+}
