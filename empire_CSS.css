@@ -87,7 +87,7 @@
     z-index: -1;
     opacity: .5;
 }
-.ectem-title.cjflex > div a {
+.ectem-title.cjflex > div:not(.sempt-posteadores) a {
     display: flex;
     align-items: center;
     justify-content: center;
