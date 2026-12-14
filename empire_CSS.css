@@ -566,3 +566,12 @@ form[name="privmsg_list"] {
     line-height: 100%;
     text-align: left;
 }
+.crmp-i.cjgrid .crsubtitle > span {
+    justify-content: flex-start;
+}
+.crmp-i.cjgrid .crsubtitle > span > i {
+    font-size: .74rem;
+    color: var(--accent-1);
+    border-right: var(--border-int);
+    padding-right: 15px;
+}
