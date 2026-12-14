@@ -459,3 +459,15 @@ form[name="notif_opts"] .submit-buttons {
     border-bottom: var(--border-ext) !important;
     border-top: var(--border-ext);
 }
+.td.posts {}#memberlist td.posts i {
+    font-size: 1.2rem;
+    color: var(--color-icons);
+}
+
+#memberlist td {
+    font-size: .65rem;
+}
+
+#memberlist td strong, #memberlist td b {
+    font-weight: 700;
+}
