@@ -471,3 +471,98 @@ form[name="notif_opts"] .submit-buttons {
 #memberlist td strong, #memberlist td b {
     font-weight: 700;
 }
+ul#privmsgs-menu {
+    height: 65px;
+    margin-bottom: 10px;
+    padding: 0 !important;
+    background: var(--background-1);
+    border: var(--border-ext);
+}
+
+.cjgrid.privboton {
+    border-right: var(--border-ext) !important;
+}
+
+ul#privmsgs-menu .crsubtitle {
+    padding-right: 15px;
+}
+
+form[name="privmsg_list"] {
+    border: var(--border-ext);
+    background: var(--background-transparent);
+}
+
+.cr-content.cjgrid {
+    padding: 10px;
+    margin-top: -5px;
+}
+
+.msjmrk.cjflex {
+    border-top: var(--border-ext);
+}
+
+.msjmrk.cjflex  a {
+    background: var(--accent-1);
+    color: #fafafa;
+    text-transform: uppercase;
+    font-weight: 500;
+    border-radius: var(--border-radius);
+    padding: 4px 15px;
+    margin-right: 3px;
+    border: var(--border-ext);
+}
+
+.cr-mp.cjgrid {
+    border: var(--border-int);
+    border-radius: var(--border-radius);
+    background: var(--background-1);
+    grid-template-columns: 100px auto 55px;
+    text-shadow: var(--text-shadow);
+    height: 110px;
+}
+
+.crmp-m.cjflex {
+    background: var(--background-3);
+    border-left: var(--border-int);
+}
+
+.crmp-icon.cjflex {
+    font-size: 2.5rem;
+    color: var(--color-icons);
+}
+
+.crmp-i.cjgrid .crsubtitle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex-direction: column;
+}
+
+.crmp-i.cjgrid {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px 0 0;
+    text-transform: uppercase;
+    font-weight: 500;
+    align-items: center;
+}
+
+.crmp-i.cjgrid .crsubtitle > span {
+    width: 210px;
+    background: var(--background-2);
+    padding: 6px 10px;
+    border-radius: var(--border-radius);
+    border: var(--border-int);
+    font-size: .68rem;
+    display: flex;
+    gap: 10px;
+}
+
+.crmp-i.cjgrid > a {
+    font-size: .85rem;
+    width: 100%;
+    justify-content: flex-start;
+    line-height: 100%;
+    text-align: left;
+}
