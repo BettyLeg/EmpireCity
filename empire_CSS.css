@@ -438,6 +438,11 @@ textarea.inputbox {
     border: var(--border-int);
     box-sizing: border-box;
     font-size: .7rem;
+    background: var(--accent-1) !important;
+    text-shadow: none;
+    color: #fafafa !important;
+    font-weight: 500 !important;
+    padding: 6px 4px;
 }
 table.table1 tbody tr td {
     border: var(--border-int) !important;
