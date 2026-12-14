@@ -205,6 +205,7 @@ a.button1, input.button1, a.button2, input.button2, button.button2, .external-mo
     border: var(--border-ext) !important;
     border-radius: var(--border-radius);
     font-size: .7rem !important;
+    font-weight: 500 !important;
 }
 
 #postingbox dt {
@@ -432,3 +433,24 @@ textarea.inputbox {
     color: var(--accent);
 }
 .panel > .inner > fieldset > dl{width: calc(calc(100% - 10px) / 2)}
+#cp-main table.table1 thead th {
+    border-bottom: 0;
+    border: var(--border-int);
+    box-sizing: border-box;
+    font-size: .7rem;
+}
+table.table1 tbody tr td {
+    border: var(--border-int) !important;
+    font-size: .7rem;
+    color: var(--color-post);
+    font-weight: 600;
+}
+#cp-main .panel p.right-box{
+        justify-content: flex-end;
+    gap: 5px;
+    color: var(--color-text);
+}
+form[name="notif_opts"] .submit-buttons {
+    border-bottom: var(--border-ext) !important;
+    border-top: var(--border-ext);
+}
