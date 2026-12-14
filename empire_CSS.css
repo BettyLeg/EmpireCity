@@ -344,3 +344,83 @@ a#fa_notifications:after {
     font-size: .9rem;
     font-family: uicons-solid-rounded !important;
 }
+#tabs {
+    margin-bottom: 10px;
+}
+#tabs li {
+    font-weight: 600;
+    color: var(--color-post);
+    border: var(--border-ext);
+}
+
+.panel {
+    border: var(--border-ext);
+    overflow: hidden;
+}
+
+#cp-main h1.page-title {
+    border-bottom: var(--border-ext);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    width: 101%;
+    font-weight: 700;
+    font-size: .8rem;
+    letter-spacing: .5px;
+}
+
+#cp-main .page-title::before {
+    content: "\e096";
+    font-family: uicons-solid-rounded !important;
+    font-size: .75rem;
+}
+
+#cp-main .panel p {
+    border-left: 0;
+    border: var(--border-int);
+    text-align: center;
+    font-weight: 600;
+    color: var(--color-post);
+    margin-bottom: 5px;
+}
+
+#cp-main .panel fieldset dl {
+    border: var(--border-int);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+#cp-main .panel fieldset {
+    border: var(--border-int);
+}
+
+.panel > .inner > fieldset > dl > dt {
+    border-bottom: var(--border-int);
+    font-size: .7rem;
+}
+
+#ucp .panel > .inner > fieldset > dl > dd {
+    font-weight: 600;
+    color: var(--color-post);
+}
+#cp-main .panel:not(:last-child) {
+    border-bottom: var(--border-ext);
+}
+#ucp .panel > .inner > fieldset > dl > dd {
+    box-sizing: border-box;
+    width: 100%;
+    background: var(--background-3);
+    height: 100%;
+}
+.panel > .inner > fieldset > dl > dd > input {
+    width: 100% !important;
+    box-sizing: border-box;
+    height: -webkit-fill-available;
+}
+fieldset.submit-buttons {
+    padding: 10px !important;
+    background: var(--background-3);
+    margin-top: -5px;
+}
