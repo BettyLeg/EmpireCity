@@ -424,3 +424,11 @@ fieldset.submit-buttons {
     background: var(--background-3);
     margin-top: -5px;
 }
+textarea.inputbox {
+    color: var(--color-post);
+}
+#ucp .panel > .inner > fieldset > dl > dd strong, #ucp .panel > .inner > fieldset > dl > dd a b {
+    font-weight: 600;
+    color: var(--accent);
+}
+.panel > .inner > fieldset > dl{width: calc(calc(100% - 10px) / 2)}
