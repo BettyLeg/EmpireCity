@@ -686,3 +686,56 @@ form[name="privmsg_list"] {
     box-shadow: 5px 5px 10px #0004;
     border-bottom: 10px solid var(--accent-1);
 }
+.ec-post-avatar {
+    border: var(--border-int);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.ec-post-name {
+    width: 100%;
+    display: flex;
+    gap: 5px;
+    margin-top: 5px;
+    flex-direction: row-reverse;
+}
+
+.ec-post-name > div {
+    height: 40px;
+    flex: 1 1 0;
+    border: var(--border-int);
+    background: var(--background-2);
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ec-post-name > div:last-child {
+    max-width: 40px;
+    font-size: 1rem;
+    background: var(--accent-1);
+}
+
+.ec-post-name > div:last-child a {
+    color: #fafafa;
+}
+
+.ec-post-name > div:first-child {
+    text-transform: uppercase;
+    font-size: .7rem;
+    text-shadow: var(--text-shadow);
+}
+
+.ec-post-name > div:empty {
+    display: none;
+}
+
+.ec-mp-ms.ec-post.cjgrid {
+    margin-bottom: 15px;
+}
+
+form[method="post"] .submit-buttons {
+    border-radius: var(--border-radius);
+    border: var(--border-ext);
+}
