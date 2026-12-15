@@ -575,3 +575,113 @@ form[name="privmsg_list"] {
     border-right: var(--border-int);
     padding-right: 15px;
 }
+.ec-mp-ms.ec-post.cjgrid {
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    background: var(--background-transparent);
+    border: var(--border-ext);
+    gap: 0;
+    grid-template-areas:
+        "titulo titulo"
+        "avatar contenido"
+        "avatar info";
+    grid-template-columns: 270px auto;
+    gap: 5px;
+    padding: 10px;
+    grid-template-rows: 65px auto 30px;
+}
+
+.ec-post-title {
+    grid-area: titulo;
+    margin-bottom: 5px;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.ec-post-info {
+    grid-area: info;
+    display: flex;
+    gap: 5px;
+}
+
+.ec-post-profile {
+    grid-area: avatar;
+    border: var(--border-ext);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+    border-radius: var(--border-radius);
+    background: var(--background-1);
+}
+
+.ec-post-content.ecfor-texto {
+    grid-area: contenido;
+    margin: 0;
+    border: var(--border-ext);
+}
+
+.ec-post-info > div {
+    border: var(--border-ext);
+    background: var(--background-1);
+    border-radius: var(--border-radius);
+    padding: 0 10px;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-shadow: var(--text-shadow);
+    color: var(--color-post);
+    font-size: .7rem;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.ec-post-info > * {
+    border: var(--border-ext);
+    border-radius: var(--border-radius);
+    flex: 1 1 0;
+    display: flex;
+    align-items: center;
+    height: 30px;
+}
+
+.ec-post-info > a {
+    width: 50px;
+    max-width: 50px;
+    justify-content: center;
+    background: var(--accent-1);
+    color: #fafafa;
+    font-size: 1rem;
+}
+.ec-post-info > div strong{font-weight: 700}
+.ec-post-info > div > i {
+    font-size: .85rem;
+    color: var(--accent-1);
+    border-right: var(--border-int);
+    padding-right: 15px;
+}
+
+.crpanel-headera {
+    border: var(--border-ext);
+    margin: 30px 0 10px;
+    background: var(--background-1);
+    padding: 10px;
+    border-radius: var(--border-radius);
+    text-transform: uppercase;
+    font-weight: 600;
+    text-shadow: var(--text-shadow);
+    font-size: .72rem;
+    color: var(--color-post);
+}
+
+.cr-panela > div:last-child {
+    display: grid;
+    gap: 10px;
+}
+
+.ec-mp-ms.ec-post.cjgrid.curr_privmsg {
+    opacity: 1;
+    box-shadow: 5px 5px 10px #0004;
+    border-bottom: 10px solid var(--accent-1);
+}
