@@ -749,3 +749,6 @@ option {
 .lista-mod.fc-fondo-comun input, .lista-mod.fc-fondo-comun select {
     border: var(--border-ext) !important;
 }
+div#info_open {
+    padding: 10px;
+}
