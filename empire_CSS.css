@@ -739,3 +739,13 @@ form[method="post"] .submit-buttons {
     border-radius: var(--border-radius);
     border: var(--border-ext);
 }
+option {
+    border: var(--border-ext);
+    outline: 0;
+    font-size: .7rem;
+    font-weight: 600;
+    text-shadow: var(--text-shadow);
+}
+.lista-mod.fc-fondo-comun input, .lista-mod.fc-fondo-comun select {
+    border: var(--border-ext) !important;
+}
