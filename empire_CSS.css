@@ -787,3 +787,4 @@ dl.codebox dd, dl.codebox code, blockquote div {
 ul {
     list-style-type: circle;
 }
+blockquote cite:before{content: ""}
