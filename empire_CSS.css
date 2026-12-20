@@ -100,6 +100,9 @@
     font-weight: 600;
     padding: 12px;
 }
+.watch-ec >a {
+    font-size: .7rem !important;
+}
 .cajon-respuesta .h3:before {
     content: "\e567" !important;
     font-family: uicons-solid-rounded!important;
