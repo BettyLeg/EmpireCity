@@ -752,3 +752,31 @@ option {
 div#info_open {
     padding: 10px;
 }
+blockquote cite, dl.codebox dt {
+    background: var(--background-3);
+    text-shadow: none;
+    font-size: .64rem;
+    border-bottom: var(--border-ext);
+    color: var(--accent);
+    text-shadow: var(--text-shadow);
+    font-weight: 700;
+}
+
+blockquote, .codebox {
+    border: var(--border-ext) !important;
+}
+
+dl.codebox dd, dl.codebox code, blockquote div {
+    color: var(--color-post) !important;
+    font-size: .7rem;
+}
+.empirepost b, .empirepost strong {
+    color: var(--accent);
+}
+
+.empirepost u {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: .7rem;
+    border-bottom: 2px solid var(--accent);
+}
