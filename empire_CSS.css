@@ -94,11 +94,11 @@
     background: var(--accent-1);
     border: var(--border-ext);
     border-radius: var(--border-radius);
-    font-size: .75rem;
+    font-size: 1rem;
     color: #fafafa;
     text-transform: uppercase;
     font-weight: 600;
-    padding: 6px 15px;
+    padding: 12px;
 }
 .cajon-respuesta .h3:before {
     content: "\e567" !important;
