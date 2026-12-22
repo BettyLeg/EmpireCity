@@ -799,3 +799,50 @@ div#cajon-notis {
     border-radius: var(--border-radius);
     overflow: hidden;
 }
+.notis_panel {
+    display: flex;
+    border: var(--border-ext);
+}
+.notis_panel:before {
+    display: none;
+}
+.notis_panel>a {
+    padding-left: 20px;
+    font-size: .8rem;
+}
+.notis_panel>span {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 131px;
+    min-width: 88px;
+    flex-direction: column;
+    font-weight: 600;
+    line-height: 100%;
+    background: var(--background-2);
+    color: var(--color-post);
+    text-shadow: var(--text-shadow);
+    border-left: var(--border-ext);
+}
+.notis_panel >span> b {
+    font-size: .75rem;
+    font-weight: 800;
+    color: var(--accent-1);
+}
+.notis_panel > span:last-child {
+    background: var(--background-3);
+}
+ul#notif_list {
+    border: var(--border-ext);
+    background: var(--background-transparent);
+}
+ul#notif_list>li:not(.see_all) {
+    border: var(--border-ext);
+}
+ul#notif_list .delete {
+    border-left: var(--border-ext);
+}
+ul#notif_list .delete:after {
+    font-family: uicons-solid-rounded!important;
+}
