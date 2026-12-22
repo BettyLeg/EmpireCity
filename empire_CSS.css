@@ -846,3 +846,6 @@ ul#notif_list .delete {
 ul#notif_list .delete:after {
     font-family: uicons-solid-rounded!important;
 }
+ul#notif_list .contentText strong, ul#notif_list .contentText a,.contentTime {
+    font-weight: 700 !important;
+}
