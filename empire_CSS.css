@@ -835,7 +835,7 @@ div#cajon-notis {
 }
 ul#notif_list {
     border: var(--border-ext);
-    background: var(--background-transparent);
+    background: var(--background-2);
 }
 ul#notif_list>li:not(.see_all) {
     border: var(--border-ext);
