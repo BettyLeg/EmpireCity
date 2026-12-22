@@ -793,7 +793,7 @@ ul {
 blockquote cite:before{content: ""}
 div#cajon-notis {
     position: fixed;
-    top: 100px;
+    top: 60px;
     z-index: 9999999;
     right: 15px;
     border-radius: var(--border-radius);
