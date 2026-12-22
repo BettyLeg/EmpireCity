@@ -849,3 +849,13 @@ ul#notif_list .delete:after {
 ul#notif_list .contentText strong, ul#notif_list .contentText a,.contentTime {
     font-weight: 700 !important;
 }
+ul#notif_list .delete{top:0;}
+ul#notif_list .content {font-size: .7rem;}
+ul#notif_list .content a {
+    font-size: .65rem !important;
+    font-weight: 600 !important;
+}
+.contentTime {
+    width: 100%;
+    padding-top: 5px;
+}
