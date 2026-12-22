@@ -808,7 +808,9 @@ div#cajon-notis {
 }
 .notis_panel>a {
     padding-left: 20px;
-    font-size: .8rem;
+    font-size: .7rem;
+    font-style: normal;
+    font-weight: 700;
 }
 .notis_panel>span {
     text-align: center;
@@ -859,3 +861,5 @@ ul#notif_list .content a {
     width: 100%;
     padding-top: 5px;
 }
+div#fa_right, #cajon-notis {overflow: unset !important;}
+.notis_panel, #notif_list {box-shadow: 0 0 10px #0006;}
