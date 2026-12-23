@@ -867,12 +867,13 @@ ul#notif_list .content a {
     border: var(--border-ext);
     border-left: 0;
     border-right: 0;
-    background: var(--accent-1);
-    color: #fafafa;
+    background: var(--background-2);
+    color: var(--accent-1);
     text-transform: uppercase;
-    font-weight: 600;
+    font-weight: 700;
     letter-spacing: .5px;
     padding: 10px 20px;
-    font-size: .65rem;
+    font-size: .7rem;
+    text-shadow: var(--text-shadow);
 }
 .forumbg.semp-forumbg.ec-ptem {padding: 0;}
