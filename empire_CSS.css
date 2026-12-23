@@ -863,3 +863,16 @@ ul#notif_list .content a {
 }
 .notis_panel, #notif_list {box-shadow: 0 0 10px #0006;}
 .sceditor-container iframe, .sceditor-container textarea{color: var(--color-post);}
+.ec-p-tem {
+    border: var(--border-ext);
+    border-left: 0;
+    border-right: 0;
+    background: var(--accent-1);
+    color: #fafafa;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: .5px;
+    padding: 10px 20px;
+    font-size: .65rem;
+}
+.forumbg.semp-forumbg.ec-ptem {padding: 0;}
