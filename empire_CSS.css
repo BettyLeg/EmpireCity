@@ -862,3 +862,4 @@ ul#notif_list .content a {
     padding-top: 5px;
 }
 .notis_panel, #notif_list {box-shadow: 0 0 10px #0006;}
+.sceditor-container iframe, .sceditor-container textarea{color: var(--color-post);}
