@@ -130,7 +130,7 @@ form#quick_reply {
     margin: 0 1px;
 }
 .pagination > span > strong {
-    background: var(--accent);
+    background: var(--accent-1);
     text-shadow: none;
     color: #fafafa;
     font-weight: 500;
