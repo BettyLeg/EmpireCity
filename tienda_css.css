@@ -47,27 +47,24 @@ div#sem-productos {
     gap: 10px;
   margin-bottom: 20px;
 }
-
 .sem-sector {
     border-radius: var(--border-radius);
     border: var(--border-ext);
     background: var(--background-transparent);
+    overflow: hidden;
 }
-
 .sem-sector > h2 {
     display: flex;
     align-items: center;
     justify-content: flex-start;
     border-bottom: var(--border-ext);
-    background: var(--background-1);
+    background: var(--accent-1);
     padding: 10px 20px;
     text-transform: uppercase;
-    font-weight: 700;
-    color: var(--accent-1);
-    text-shadow: var(--text-shadow);
+    font-weight: 600;
+    color: #fafafa;
     font-size: .8rem;
 }
-
 .contenedor-productos {
     padding: 20px;
     display: flex;
@@ -83,53 +80,68 @@ div#sem-productos {
     overflow: hidden;
   min-width: 200px;
 }
-
 .sem-producto img {
     width: 40px;
+    background: var(--background-1);
+    padding: 15px;
+    border: var(--border-ext);
+    border-radius: 10px;
 }
-
 .sem-prod-nombre {
     border-bottom: var(--border-ext);
     background: var(--background-2);
-    padding: 6px 10px;
+    padding: 12px;
     text-transform: uppercase;
-    font-weight: 600;
-    font-size: .7rem;
+    font-weight: 700;
+    font-size: .75rem;
     color: var(--accent-1);
     text-shadow: var(--text-shadow);
 }
-
 .sem-prod-info {
     display: grid;
-    gap: 10px;
-    grid-template-columns: 70px auto;
+    grid-template-rows: 120px auto;
 }
-
 .sem-prod-info > div:first-child {
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 70px;
+    background: linear-gradient(to top, var(--accent-1) -30%, var(--background-3));
+    border-bottom: var(--border-ext);
 }
-
 .sem-prod-info > div:last-child {
-    display: flex;
-    padding: 15px;
+    display: grid;
+    padding: 5px;
     gap: 5px;
     text-transform: uppercase;
     font-size: .72rem;
     font-weight: 600;
     color: var(--accent-1);
     text-shadow: var(--text-shadow);
-    flex-direction: column;
+    grid-template-columns: auto 65px;
 }
 .sem-prod-info precio {
     display: flex;
     align-items: center;
     justify-content: space-between;
     font-weight: 700;
+    background: var(--background-2);
+    padding: 0 10px 0 0;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    border: var(--border-ext);
 }
-.sem-prod-info precio i {font-size: 1rem;}
+.sem-prod-info precio i {
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background: var(--accent-1);
+    width: 40px;
+    text-shadow: none;
+    color: #fafafa;
+    border-right: var(--border-ext);
+}
 .sem-prod-info button {
     border: var(--border-int);
     border-radius: var(--border-radius);
