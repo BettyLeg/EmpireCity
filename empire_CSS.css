@@ -910,3 +910,6 @@ form#frmAgreement {
     content: "\f538";
     font-family: 'uicons-solid-rounded' !important;
 }
+#cp-main .panel fieldset dl:has(#wantsnews) {
+    width: 100% !important;
+}
