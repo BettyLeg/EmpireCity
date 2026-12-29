@@ -913,3 +913,30 @@ form#frmAgreement {
 #cp-main .panel fieldset dl:has(#wantsnews) {
     width: 100% !important;
 }
+form[action="/login"] {border: var(--border-ext);}
+form[action="/login"] .panel {background: var(--background-transparent) !important;}
+fieldset.fields1.left.fld_connexion > dl {
+    border: var(--border-ext);
+    padding-bottom: 5px;
+}
+fieldset.fields1.left.fld_connexion > dl > dt {
+    padding: 0;
+    margin: 0;
+}
+fieldset.fields1.left.fld_connexion > dl:nth-child(2) > dd:last-child {
+    border-top: var(--border-ext);
+    background: var(--background-3);
+}
+fieldset.fields1.left.fld_connexion > dl > dt {
+    border-bottom: var(--border-ext);
+    background: var(--background-2);
+}
+fieldset.fields1.left.fld_connexion > dl:not(:last-child) > dt:not(:empty) label {
+    color: var(--accent);
+    text-shadow: var(--text-shadow);
+}
+form .h3 {
+    border-bottom: var(--border-ext) !important;
+    font-weight: 700 !important;
+}
+form .h3:before {display:none}
