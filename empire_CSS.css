@@ -880,3 +880,33 @@ ul#notif_list .content a {
     text-shadow: var(--text-shadow);
 }
 .forumbg.semp-forumbg.ec-ptem {padding: 0;}
+form#frmAgreement {
+    overflow: hidden;
+    border: var(--border-ext);
+}
+
+#frmAgreement .u {
+    border-bottom: var(--border-ext);
+}
+
+#frmAgreement .panel p, #frmAgreement .panel > span:not(a) {
+    border: var(--border-ext);
+    color: var(--color-post);
+    text-shadow: var(--text-shadow);
+}
+
+#frmAgreement .panel > div > div p label {
+    text-shadow: none;
+    font-weight: 600;
+    font-size: .7rem;
+}
+
+#frmAgreement .panel > div > div p label a {
+    color: #fafafa;
+}
+
+#frmAgreement .panel:first-child > p::before {
+    border-right: var(--border-ext);
+    content: "\f538";
+    font-family: 'uicons-solid-rounded' !important;
+}
