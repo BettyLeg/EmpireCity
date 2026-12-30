@@ -88,7 +88,7 @@ function renderCarrito() {
   $("#carrito").html("");
 
   if (carrito.length === 0) {
-    $("#carrito").html("<p>El carrito estÃ¡ vacÃ­o</p>");
+    $("#carrito").html("<p>El carrito no tiene items.</p>");
     return;
   }
 
