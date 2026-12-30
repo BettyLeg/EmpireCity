@@ -80,12 +80,18 @@ div#sem-productos {
     overflow: hidden;
   min-width: 200px;
 }
+.sem-producto:hover img {
+    outline-width: 50px;
+    transform: rotate(5deg);
+}
 .sem-producto img {
     width: 40px;
     background: var(--background-1);
     padding: 15px;
     border: var(--border-ext);
     border-radius: 10px;
+    transition: .3s ease-in;
+    outline: 0 solid var(--accent-1);
 }
 .sem-prod-nombre {
     border-bottom: var(--border-ext);
@@ -107,6 +113,7 @@ div#sem-productos {
     justify-content: center;
     background: linear-gradient(to top, var(--accent-1) -30%, var(--background-3));
     border-bottom: var(--border-ext);
+    overflow: hidden;
 }
 .sem-prod-info > div:last-child {
     display: grid;
