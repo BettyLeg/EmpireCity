@@ -940,3 +940,43 @@ form .h3 {
     font-weight: 700 !important;
 }
 form .h3:before {display:none}
+.sceditor-dropdown.sceditor-mention {
+    padding: 5px;
+    background: var(--background-transparent) !important;
+    border: var(--border-ext) !important;
+    width: 200px;
+}
+
+input#sceditor-input-mention:focus {
+    color: #fafafa !important;
+    font-weight: 500;
+}
+
+input#sceditor-input-mention {
+    border: var(--border-int) !important;
+    color: var(--color-post) !important;
+    font-family: 'Poppins';
+    margin-bottom: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+div#sceditor-mention-div > p {
+    background: var(--background-1);
+    padding: 5px;
+    margin-bottom: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    border: var(--border-int);
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-size: .7rem !important;
+    text-shadow: var(--text-shadow);
+}
+
+div#sceditor-mention-div > p:hover {
+    background: var(--accent-1);
+    text-shadow: none;
+    color: #fafafa;
+}
