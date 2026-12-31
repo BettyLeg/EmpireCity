@@ -1,5 +1,5 @@
-.day .tienda-informacion{--gradient: linear-gradient(to top, hsl(from var(--accent-1) h s calc(l - 10)) -30%, var(--background-3))}
-.night .tienda-informacion{--gradient: linear-gradient(to top, hsl(from var(--accent-1) h s calc(l + 10)) -30%, var(--background-3))}
+.day .contenedor-productos{--gradient: linear-gradient(to top, hsl(from var(--accent-1) h s calc(l - 10)) -30%, var(--background-3))}
+.night .contenedor-productos{--gradient: linear-gradient(to top, hsl(from var(--accent-1) h s calc(l + 10)) -30%, var(--background-3))}
 .tienda-informacion {
     border: var(--border-ext);
     margin: 5px 0 20px;
