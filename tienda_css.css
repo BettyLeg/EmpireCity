@@ -1,3 +1,5 @@
+.day .tienda-informacion{--gradient: linear-gradient(to top, hsl(from var(--accent-1) h s calc(l - 10)) -30%, var(--background-3))}
+.night .tienda-informacion{--gradient: linear-gradient(to top, hsl(from var(--accent-1) h s calc(l + 10)) -30%, var(--background-3))}
 .tienda-informacion {
     border: var(--border-ext);
     margin: 5px 0 20px;
@@ -80,10 +82,6 @@ div#sem-productos {
     overflow: hidden;
   min-width: 200px;
 }
-.sem-producto:hover img {
-    outline-width: 50px;
-    transform: rotate(5deg);
-}
 .sem-producto img {
     width: 40px;
     background: var(--background-1);
@@ -111,7 +109,7 @@ div#sem-productos {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(to top, var(--accent-1) -30%, var(--background-3));
+    background: var(--gradient);
     border-bottom: var(--border-ext);
     overflow: hidden;
 }
